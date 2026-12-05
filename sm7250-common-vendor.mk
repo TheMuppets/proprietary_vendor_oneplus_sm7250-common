@@ -855,7 +855,6 @@ PRODUCT_PACKAGES += \
     qrtr-ns \
     qseecomd \
     qti \
-    rmt_storage \
     sensors.qti \
     shsusrd \
     slim_daemon \
