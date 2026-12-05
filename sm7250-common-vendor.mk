@@ -28,8 +28,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/sm7250-common/proprietary/odm/etc/sensor/config/bitra_qrd_icm4x6xx_0.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/bitra_qrd_icm4x6xx_0.json \
     vendor/oneplus/sm7250-common/proprietary/odm/etc/sensor/config/bitra_qrd_mmc5603x_0.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/bitra_qrd_mmc5603x_0.json \
     vendor/oneplus/sm7250-common/proprietary/odm/etc/sensor/sensor_config.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/sensor_config.json \
-    vendor/oneplus/sm7250-common/proprietary/odm/etc/wifi/bdwlan.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlan.bin \
-    vendor/oneplus/sm7250-common/proprietary/odm/etc/wifi/bdwlanu.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlanu.bin \
     vendor/oneplus/sm7250-common/proprietary/odm/firmware/fastchg/132700/oplus_vooc_fw_rt5125.bin:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/132700/oplus_vooc_fw_rt5125.bin \
     vendor/oneplus/sm7250-common/proprietary/odm/firmware/fastchg/19015/oplus_vooc_fw.bin:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/19015/oplus_vooc_fw.bin \
     vendor/oneplus/sm7250-common/proprietary/odm/firmware/fastchg/19016/oplus_vooc_fw.bin:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/19016/oplus_vooc_fw.bin \
@@ -60,7 +58,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/sm7250-common/proprietary/odm/firmware/fastchg/20813/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/20813/charging_thermal_config_default.txt \
     vendor/oneplus/sm7250-common/proprietary/odm/firmware/fastchg/20814/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/20814/charging_thermal_config_default.txt \
     vendor/oneplus/sm7250-common/proprietary/odm/firmware/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/charging_thermal_config_default.txt \
-    vendor/oneplus/sm7250-common/proprietary/odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_ODM)/vendor/etc/wifi/WCNSS_qcom_cfg.ini \
     vendor/oneplus/sm7250-common/proprietary/odm/vendor/firmware/widevine.b00:$(TARGET_COPY_OUT_ODM)/vendor/firmware/widevine.b00 \
     vendor/oneplus/sm7250-common/proprietary/odm/vendor/firmware/widevine.b01:$(TARGET_COPY_OUT_ODM)/vendor/firmware/widevine.b01 \
     vendor/oneplus/sm7250-common/proprietary/odm/vendor/firmware/widevine.b02:$(TARGET_COPY_OUT_ODM)/vendor/firmware/widevine.b02 \
@@ -816,7 +813,6 @@ PRODUCT_PACKAGES += \
     adsprpcd \
     cdsprpcd \
     cnd \
-    cnss-daemon \
     dpmQmiMgr \
     feature_enabler_client \
     android.hardware.bluetooth@1.0-service-qti \
